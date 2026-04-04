@@ -22,7 +22,7 @@ function logDebugInfo() {
    *   _log("message");
    *
    * 出力内容:
-   *   [連番, 行番号, 時刻, ファイル名, 引数...]
+   *   [連番, 時刻, ファイル名, 行番号, 引数...]
    *
    * 補足:
    *   - 呼び出し元のファイル名・行番号を自動取得
@@ -76,8 +76,8 @@ function logDebugInfo() {
         return arg;
       });
 
-    console[line !== -1 ? "log" : "error"](c++, line, t, `[${file}]`, ...processed);
-    return {cnt: c, line, time: t, file, args: processed,error: line === -1};
+    console[line !== -1 ? "log" : "error"](c++, t, `[${file}]`, line, ...processed);
+    return {cnt: c, time: t, file, line, args: processed,error: line === -1};
   };
 }
 // #endregion ^ Debug
