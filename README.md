@@ -56,3 +56,9 @@ const _log = window.CONFIG?.DEBUG ? logDebugInfo() : () => {};
 ## バージョン
 
 * version: 1.0.0
+
+---
+
+## ライセンス
+
+[MIT License](LICENSE)
