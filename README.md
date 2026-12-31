@@ -14,6 +14,16 @@
 
 ## 使い方
 
+### manifest.json
+
+```
+  "content_scripts": [
+    {
+      "js": ["libs/Debug/logDebugInfo.js", "content.js"]
+    }
+  ]
+```
+
 ### 基本
 
 ```javascript
@@ -34,13 +44,13 @@ const _log = window.CONFIG?.DEBUG ? logDebugInfo() : () => {};
 ## 出力形式
 
 ```text
-連番 行番号 時刻 [ファイル名] メッセージ...
+連番 時刻 [ファイル名] 行番号 メッセージ...
 ```
 
 例：
 
 ```
-1 123 12:34:56.789 [content.js] test message
+1 12:34:56.789 [content.js] 123 test message
 ```
 
 ---
